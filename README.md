@@ -1,4 +1,4 @@
-<img src="https://github.com/deerios/deerios/blob/master/assets/banner.png">
+<img src="https://github.com/deerios/deerios/blob/main/assets/banner.png">
 
 <div align="center">
   
